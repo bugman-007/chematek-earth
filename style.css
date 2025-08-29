@@ -1,0 +1,11 @@
+/*
+Theme Name: GlobeModel
+Theme URI: https://example.com/
+Author: Dmytro
+Description: Custom Three.js Globe Wireframe Theme
+Version: 1.0
+*/
+#globe-wireframe {
+    height: 100vh; /* Important for ScrollTrigger pinning */
+    position: relative;
+  }

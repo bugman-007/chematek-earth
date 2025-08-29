@@ -1,0 +1,11 @@
+[
+  { "title": "ITALY", "lat": 50.57894, "lng": 0.95710 },
+  { "title": "FRANCE", "lat": 53.95555, "lng": -4.85717 },
+  { "title": "UK", "lat": 63.60180, "lng": -8.63397 },
+  { "title": "SUISSE", "lat": 60.01072, "lng": 1.94588 },
+  { "title": "AUSTRALIA", "lat": -24.94733, "lng": 108.83952 },
+  { "title": "USA", "lat": 37.39344, "lng": -87.07594 },
+  { "title": "INDIA", "lat": 22.92567, "lng": 65.82231 },
+  { "title": "CHINA", "lat": 27.2758, "lng": 100.4142 },
+  { "title": "SINGAPORE", "lat": 4.28385, "lng": 91.84702 }
+]
